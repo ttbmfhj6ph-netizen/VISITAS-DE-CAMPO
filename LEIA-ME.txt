@@ -3,8 +3,9 @@ ROTAS DE CAMPO - como colocar no ar e usar
 
 O QUE É
 Aplicativo que abre no navegador (Chrome/Android, Safari/iPhone, Chrome/Edge no computador),
-lê a planilha de estabelecimentos, mostra as propriedades pendentes em vermelho e as
-visitadas em azul, sugere a rota do dia e funciona sem internet depois de instalado.
+lê suas planilhas (uma por atividade), mostra as propriedades pendentes em vermelho, as
+visitadas no app em azul e as já registradas na planilha em cinza. Você decide a rota; o app
+mostra onde você está (GPS) e funciona sem internet depois de instalado.
 
 PASSO 1 - COLOCAR OS ARQUIVOS NA INTERNET (uma única vez, por quem administra)
 O navegador só libera modo offline e GPS para endereços https. Os arquivos deste
@@ -25,17 +26,29 @@ PASSO 2 - INSTALAR EM CADA TABLET (com internet, uma única vez)
   5. Teste: coloque o tablet em modo avião e abra o app.
 
 USO NO DIA A DIA
-  - Aba "Rota do dia": toque em "Sugerir região com mais pendentes" ou toque no mapa para
-    escolher o destino. O app seleciona as pendentes no raio e no corredor do caminho e
-    ordena a visita. Ajuste raio, corredor e máximo de visitas.
-  - Em cada parada: botão "Visitada" (fica azul e registra data, hora e GPS).
-  - "Exportar GPX" abre a rota no Organic Maps/OsmAnd para navegar por estrada offline.
-  - Ao fim: aba "Dados" > "Exportar visitas feitas no app" gera a planilha para você lançar no sistema.
-  - Quando baixar uma planilha nova do sistema, importe de novo: as marcações do app são mantidas.
+  - Aba "Dados": importe cada planilha no campo da sua atividade (Abertura de cadastro,
+    Brucelose ou outra criada por você). Importar de novo só substitui aquela atividade.
+  - Se a planilha tiver muitos municípios, o app pergunta quais usar (tem busca e botões por
+    regional para marcar todos os municípios dela de uma vez).
+  - Se não reconhecer as colunas de latitude/longitude (decimal, com vírgula, graus/min/seg,
+    coluna única), abre uma tela para você indicar as colunas; a escolha fica salva.
+  - Menus recolhíveis: toque em "Filtros" para abrir/fechar os filtros; toque na aba ativa
+    (ou em "Menu", no tablet) para recolher o painel e ver mais mapa.
+  - Girar o mapa: gire com dois dedos na tela (celular e tablet). O botão "Norte" volta o norte
+    para cima. No menu "...", "Frente" liga o GPS e gira o mapa sozinho para a frente
+    de onde você está indo (só gira quando em movimento).
+  - Filtro por atividade: marque uma ou mais; nada marcado mostra todas.
+  - Toque no ponto: aparecem produtor, propriedade e atividades. Botão "Marcar visitada"
+    (fica azul e registra data, hora e GPS). "Minha lista" guarda as que você escolher.
+  - "Traçar rota até aqui" (no balão da propriedade): desenha em azul a rota por estrada, da sua
+    posição até a propriedade. Precisa de internet NA HORA de traçar; depois a linha fica salva
+    e continua na tela sem sinal. O pontilhado é o trecho final fora de vias mapeadas.
+  - Botão GPS: mostra sua posição no mapa, também sem internet.
+  - "Exportar lista" gera GPX/KML para abrir no Organic Maps/OsmAnd.
+  - Ao fim: "Exportar visitas feitas no app" gera a planilha para lançar no sistema.
 
 LIMITES
-  - A distância/tempo mostrados são estimativas em linha reta x 1,3. A rota real por
-    estrada é a do app de navegação (GPX).
+  - O app não sugere rota nem estima tempo/distância: a rota por estrada é a do app de navegação.
   - O app não envia nada para lugar nenhum. Os dados ficam só no aparelho; faça a exportação
     das visitas ao fim do dia para não depender do aparelho.
   - CPF/CNPJ da planilha são ignorados.
