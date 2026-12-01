@@ -1,3 +1,6 @@
+ROTAS DE CAMPO
+Desenvolvido por Samuel Santos (AFEDAF II - INDEA/MT), 2026.
+
 ROTAS DE CAMPO - como colocar no ar e usar
 ===========================================
 
@@ -34,9 +37,10 @@ USO NO DIA A DIA
     coluna única), abre uma tela para você indicar as colunas; a escolha fica salva.
   - Menus recolhíveis: toque em "Filtros" para abrir/fechar os filtros; toque na aba ativa
     (ou em "Menu", no tablet) para recolher o painel e ver mais mapa.
-  - Girar o mapa: gire com dois dedos na tela (celular e tablet). O botão "Norte" volta o norte
-    para cima. No menu "...", "Frente" liga o GPS e gira o mapa sozinho para a frente
-    de onde você está indo (só gira quando em movimento).
+  - Girar o mapa: automático. Com o GPS ligado, o mapa gira sozinho para a frente de onde você
+    está indo (botão "Girar auto"; toque nele para voltar ao norte fixo). Só gira em movimento
+    e ignora curvas pequenas. Se girar com dois dedos, o automático pausa por 15 s.
+    O botão "Norte" também volta o norte para cima.
   - Filtro por atividade: marque uma ou mais; nada marcado mostra todas.
   - Toque no ponto: aparecem produtor, propriedade e atividades. Botão "Marcar visitada"
     (fica azul e registra data, hora e GPS). "Minha lista" guarda as que você escolher.
