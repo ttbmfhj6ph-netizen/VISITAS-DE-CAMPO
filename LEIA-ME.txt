@@ -47,6 +47,9 @@ USO NO DIA A DIA
   - "Traçar rota até aqui" (no balão da propriedade): desenha em azul a rota por estrada, da sua
     posição até a propriedade. Precisa de internet NA HORA de traçar; depois a linha fica salva
     e continua na tela sem sinal. O pontilhado é o trecho final fora de vias mapeadas.
+    ATENÇÃO: é uma linha de referência para ver o caminho geral, não navegação por voz. Dentro da
+    cidade ela pode errar mão única e outras restrições. Para dirigir, use "Abrir no app de mapas"
+    (Organic Maps/OsmAnd/Google Maps), que seguem as regras de trânsito.
   - Botão GPS: mostra sua posição no mapa, também sem internet.
   - "Exportar lista" gera GPX/KML para abrir no Organic Maps/OsmAnd.
   - Ao fim: "Exportar visitas feitas no app" gera a planilha para lançar no sistema.
